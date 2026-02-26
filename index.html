@@ -1,10 +1,18 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Moja stránka</title>
+    <title>Môj prvý JS</title>
 </head>
 <body>
-    <h1>Ahoj svet!</h1>
-    <p>Toto je moja prvá webstránka cez GitHub.</p>
+
+    <h1 id="nadpis">Ahoj svet</h1>
+    <button onclick="zmenText()">Klikni na mňa</button>
+
+    <script>
+        function zmenText() {
+            document.getElementById("nadpis").innerText = "Práve si zmenil text 🎉";
+        }
+    </script>
+
 </body>
 </html>
